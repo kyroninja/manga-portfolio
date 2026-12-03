@@ -4,7 +4,7 @@ export const site = {
   role: "Husband, Electrical & Business Intelligence Engineer",
   // Shown in the speech bubble on the cover. Keep it short enough to fit an oval.
   tagline: "I turn complex engineering problems into practical solutions.",
-  description: "Portfolio of Pratish Neerputh, an electrical and business intelligence engineer, drawn as a manga volume.",
+  description: "Portfolio of Pratish Neerputh, an electrical and business intelligence engineer.",
   volume: "01",
   // Vertical text on the cover spine. ポートフォリオ = "portfolio".
   jp: "ポートフォリオ",

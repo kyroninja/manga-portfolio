@@ -6,7 +6,7 @@ import { FocusLines, Silhouette, SFX, Bubble, Caption, Barcode, PageGrid, Panel 
 
 const chapters = (await getChapters()).slice(0, 2);
 ---
-<BaseLayout title={`${site.name}: Vol. ${site.volume}`}>
+<BaseLayout title={site.name}>
   <!-- The cover -->
   <section class="page-sheet page-sheet--unnumbered cover" aria-labelledby="cover-title">
     <FocusLines class="cover__lines" seed={11} count={150} inner={0.3} x={56} y={52} />
